@@ -1,0 +1,8 @@
+what's next
+
+    1. add js for animation when scroll
+    2. responsive all pages
+    3. styling all pages (eg. update page)
+    4. ajax in search bar
+    5. dashboard
+    6. dashboard tree

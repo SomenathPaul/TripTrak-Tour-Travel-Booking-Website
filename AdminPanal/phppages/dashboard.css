@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  color: red;
+}
+::-webkit-scrollbar-track {
+  background: rgba(111, 111, 111, 0.384);
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #000000;
+  border-radius: 20px;
+}
+
+.main {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+}
+/* left sidebar */
+.sidebar {
+  min-width: 200px;
+  width: 10%;
+  height: 100%;
+  border-right: 1px solid black;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 50px 10px;
+}
+
+.logo {
+  margin-top: 50px;
+  margin-bottom: 60px;
+  width: 100px;
+  height: 50px;
+  background: url(./logo.png);
+  background-size: cover;
+}
+
+.sidebar-list {
+  width: 100%;
+}
+
+.sidebar-list a {
+  color: white;
+  text-decoration: none;
+  margin-left: 10px;
+}
+.sidebar-list li {
+  padding: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.sidebar-list li:hover {
+  background-color: #5b5b5b88;
+}
+
+.sidebar-list hr {
+  color: #ffffff;
+}
+
+/* right content */
+.content {
+  width: 90%;
+  height: 100%;
+  overflow-y: hidden;
+}
+
+.content-bar {
+  height: 100%;
+  overflow-y: scroll;
+}
+
+.breadcrumb a {
+  color: #363636;
+  text-decoration: none;
+}
+/* total users */
+.total-user {
+  width: 100%;
+  height: fit-content;
+  margin: 20px;
+}
+.total-user h1 {
+  font-size: 30px;
+  font-family: system-ui;
+}
+.user-details {
+  width: 96%;
+  background: rgb(214, 214, 214);
+  height: 200px;
+  border-radius: 10px;
+  padding: 10px;
+  overflow-y: auto;
+}
+.user-signup-data {
+  padding: 0px 10px;
+  width: 100%;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  color: #000000;
+}
+.user-signup-data-email {
+  cursor: pointer;
+  color: blue;
+}
+.user-signup-data-email:hover {
+  text-decoration: underline;
+}
